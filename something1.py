@@ -5,5 +5,5 @@ b = int(input("Введите второе число: "))
 print(a+b)
 
 
-
-f = "requests..."
+d = "Goodbye world!"
+e = "commits...."
