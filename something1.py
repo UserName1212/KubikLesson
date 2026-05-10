@@ -6,3 +6,5 @@ print(a+b)
 
 
 d = "Goodbye world!"
+
+f = "requests..."
