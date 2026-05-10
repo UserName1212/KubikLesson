@@ -5,6 +5,5 @@ b = int(input("Введите второе число: "))
 print(a+b)
 
 
-d = "Goodbye world!"
 
 f = "requests..."
